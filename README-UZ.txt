@@ -11,6 +11,6 @@ APK olish:
 6. APK faylni telefonga yuborib, o'rnating. Android noma'lum manbadan o'rnatishga ruxsat so'rashi mumkin.
 
 Hozirgi versiya — interfeys prototipi. Haqiqiy yangiliklar uchun backend/RSS serveri,
-AI ssenariy va video uchun esa alohida provayder hamda API kalitlari hali ulanmagan.
+AI ssenariy va video uchun esa alohida provayder hamda API kalitlari hali ulanmagan..
 
 Talablar: Android Studio, JDK 17, Android SDK Platform 35, internet (Gradle paketlari uchun)..
