@@ -13,4 +13,4 @@ APK olish:
 Hozirgi versiya — interfeys prototipi. Haqiqiy yangiliklar uchun backend/RSS serveri,
 AI ssenariy va video uchun esa alohida provayder hamda API kalitlari hali ulanmagan.
 
-Talablar: Android Studio, JDK 17, Android SDK Platform 35, internet (Gradle paketlari uchun).
+Talablar: Android Studio, JDK 17, Android SDK Platform 35, internet (Gradle paketlari uchun)..
